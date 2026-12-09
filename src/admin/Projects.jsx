@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import {
-  backend, listAllProjects, saveProject, deleteProject, importStarterProjects, uploadMedia,
+  backend, listAllProjects, saveProject, deleteProject, importStarterProjects, syncProjectsFromCode, uploadMedia,
 } from '../lib/api.js'
 import { Media, coverOf, mediaKind, youtubeId } from '../lib/media.jsx'
 import { disciplines as allDisciplines } from '../data/services.js'
@@ -343,6 +343,21 @@ export default function Projects() {
     }
   }
 
+  const [sync, setSync] = useState(null) // null | { loading } | { updates, inserts } | { done }
+
+  async function previewSync() {
+    setSync({ loading: true })
+    try { setSync(await syncProjectsFromCode(false)) } catch (e) { setSync(null); setError(e.message) }
+  }
+  async function applySync() {
+    setSync((s) => ({ ...s, loading: true }))
+    try {
+      const r = await syncProjectsFromCode(true)
+      setSync({ done: r.updates.length + r.inserts.length })
+      await load()
+    } catch (e) { setSync(null); setError(e.message) }
+  }
+
   if (editing) {
     return (
       <Editor
@@ -381,6 +396,36 @@ export default function Projects() {
           <button className="adm-btn" onClick={runImport} disabled={importing}>
             {importing ? 'Importing…' : `Import ${starter.length} starter projects`}
           </button>
+        </div>
+      )}
+
+      {backend === 'supabase' && items.length > 0 && (
+        <div className="adm-card adm-card--inline">
+          <h3>Update from code</h3>
+          <p className="adm-muted">
+            Copies the latest project details written in the website code into this dashboard, so the live site shows them.
+            Projects you created here are left alone. Check the list before applying: any change you made here to the same fields is replaced.
+          </p>
+          {!sync && <button className="adm-btn" onClick={previewSync}>Check for updates</button>}
+          {sync?.loading && <p className="adm-muted">Checking…</p>}
+          {sync?.done !== undefined && <p>Done: {sync.done} project{sync.done === 1 ? '' : 's'} updated. The live site shows them now.</p>}
+          {sync?.updates && !sync.loading && (
+            sync.updates.length + sync.inserts.length === 0
+              ? <p>Everything is already up to date.</p>
+              : <>
+                  <ul>
+                    {sync.updates.map((u) => (
+                      <li key={u.slug}>
+                        <strong>{u.name}</strong>: {u.fields.join(', ')}
+                        {u.fields.includes('status') && <> ({statusLabels[u.from.status] || u.from.status} → {statusLabels[u.row.status] || u.row.status})</>}
+                      </li>
+                    ))}
+                    {sync.inserts.map((i) => <li key={i.slug}><strong>{i.name}</strong>: new project</li>)}
+                  </ul>
+                  <button className="adm-btn" onClick={applySync}>Apply {sync.updates.length + sync.inserts.length} change{sync.updates.length + sync.inserts.length === 1 ? '' : 's'}</button>{' '}
+                  <button className="adm-link" onClick={() => setSync(null)}>Cancel</button>
+                </>
+          )}
         </div>
       )}
 

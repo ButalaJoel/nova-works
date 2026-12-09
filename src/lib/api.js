@@ -175,6 +175,37 @@ export async function deleteProject(id) {
   if (error) throw error
 }
 
+// Compares the projects written in code (src/data/projects.js) with the database, by slug.
+// Returns what would change; with apply = true it also writes it. Projects that exist only in the
+// database (made in the dashboard) are never touched.
+export async function syncProjectsFromCode(apply = false) {
+  if (backend !== 'supabase') return { updates: [], inserts: [] }
+  const { data, error } = await supabase.from('projects').select('*')
+  if (error) throw error
+  const bySlug = Object.fromEntries(data.map((r) => [r.slug, r]))
+  const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null)
+  const updates = []
+  const inserts = []
+  for (const p of starter) {
+    const row = pick(p)
+    const current = bySlug[p.slug]
+    if (!current) { inserts.push({ slug: p.slug, name: p.name, row }); continue }
+    const fields = PROJECT_FIELDS.filter((k) => !same(row[k], current[k]))
+    if (fields.length) updates.push({ id: current.id, slug: p.slug, name: p.name, fields, row, from: current })
+  }
+  if (apply) {
+    for (const u of updates) {
+      const { error: e } = await supabase.from('projects').update({ ...u.row, updated_at: new Date().toISOString() }).eq('id', u.id)
+      if (e) throw new Error(`${u.name}: ${e.message}`)
+    }
+    if (inserts.length) {
+      const { error: e } = await supabase.from('projects').insert(inserts.map((i) => i.row))
+      if (e) throw e
+    }
+  }
+  return { updates, inserts }
+}
+
 export async function importStarterProjects() {
   if (backend === 'demo') return
   const { error } = await supabase.from('projects').insert(starter.map(pick))
