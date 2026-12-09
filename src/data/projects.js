@@ -220,6 +220,8 @@ export const projects = [
       'Online shop connected to the POS (live)',
       'Google Business listing',
       'Search-ready pages & WhatsApp link previews',
+      'Shop banner & product stickers',
+      'Company profile (12 pages)',
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Tailwind CSS'],
     link: 'https://mssecuritysystemsltd.com',
@@ -229,6 +231,26 @@ export const projects = [
         title: 'Logo & identity',
         body: 'A house and shield mark in sky blue and navy: home security in one glance, clear on a shop sign, an invoice or a sticker.',
         media: ['/projects/ms-home-security/brand-logo.jpg'],
+      },
+      {
+        title: 'Shop signage',
+        body: 'A 2.6 m banner for the shop front with everything a passer-by needs: what we do, the TEC Plaza address, opening hours, three phone numbers and a QR code that opens the online shop. Two stickers carry the range: a 3.76 m strip of the seven product categories and a 2.85 m column of the best sellers in each, from Motorola radios to the Minelab GPX 6000.',
+        media: [
+          '/projects/ms-home-security/shop-banner.jpg',
+          '/projects/ms-home-security/sticker-categories.jpg',
+          '/projects/ms-home-security/sticker-products.jpg',
+        ],
+      },
+      {
+        title: 'Company profile',
+        body: 'A 12-page company profile for tenders, schools, hotels and estates: who they are, mission and values, the nine systems they supply and install, the product range with real models, who they serve, a six-step process from site survey to handover, and the brands they carry.',
+        media: [
+          '/projects/ms-home-security/profile-01.jpg',
+          '/projects/ms-home-security/profile-02.jpg',
+          '/projects/ms-home-security/profile-04.jpg',
+          '/projects/ms-home-security/profile-05.jpg',
+          '/projects/ms-home-security/profile-10.jpg',
+        ],
       },
       {
         title: 'Price lists',
@@ -707,8 +729,28 @@ export const projects = [
     problem: 'Uganda Premier League fans have no fantasy football game built around their own league.',
     solution:
       'A fantasy football app for the Uganda Premier League: pick a squad within a budget, choose a captain, score points every gameweek and compete in private leagues. While the league pauses for AFCON 2027, which Uganda co-hosts, the same app runs an AFCON fantasy game.',
+    status: 'in-progress',
+    summary: 'Fantasy football for the Uganda Premier League, built on real league data: a web app, a mobile app and a data desk for match analysts.',
     disciplines: ['Software', 'Motion graphics'],
-    deliverables: ['Fantasy app', 'Private leagues', 'AFCON 2027 edition', 'Player cards & match graphics'],
+    deliverables: [
+      'Fantasy web app (live beta)',
+      'Mobile app for Android & iPhone (in build)',
+      'Data Ops app for match analysts',
+      'Real 2026/27 squads, results & fixtures',
+      'Player availability, suspensions & prices',
+      'UPL news section',
+      'Private leagues, head-to-head & cups',
+      'AFCON 2027 edition (next)',
+    ],
+    stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Expo', 'Render'],
+    link: 'https://upl-fantasy.onrender.com',
+    sections: [
+      {
+        title: 'Where it stands (December 2026)',
+        body: 'Live as a beta, starting from Gameweek 13. All 18 clubs with their real squads, the season\u2019s results and fixtures, and match sheets loaded as games are played. Players carry availability, automatic suspensions, season stats and starting prices set from their form. A news section brings in stories from upl.co.ug and fufa.co.ug with credit to the source. Behind it, a Data Ops app lets match analysts log live events, verify each other\u2019s work and publish the points. An independent project, not affiliated with the Uganda Premier League or FUFA.',
+        media: [],
+      },
+    ],
   }),
   p({
     slug: 'trading-assistant',
