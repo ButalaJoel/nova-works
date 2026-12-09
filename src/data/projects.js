@@ -63,8 +63,11 @@ export const projects = [
       'Product videos & reels',
       'Exhibition & event content',
       'Catalogue website with Paint Advisor',
+      'Staff dashboard with roles & case tracking',
+      'Colour visualiser & site search',
+      'Search-ready pages & analytics',
     ],
-    stack: ['Illustrator', 'Photoshop', 'React', 'Supabase'],
+    stack: ['Illustrator', 'Photoshop', 'React', 'Supabase', 'Vercel'],
     cover_url: '/projects/peacock-paints/cover-product-range.jpg',
     sections: [
       {
@@ -128,6 +131,11 @@ export const projects = [
           '/projects/peacock-paints/website-colours.jpg',
           '/projects/peacock-paints/website-paint-advisor.jpg',
         ],
+      },
+      {
+        title: 'After launch: the site the team runs',
+        body: 'Since going live we kept building. A staff dashboard where every team member has their own login and role: quote requests, enquiries and feedback are assigned, forwarded to a colleague and logged, with CSV export on every tab and alerts when a request waits too long. Visitors can upload a photo of their room and try Peacock colours on it in the colour visualiser, and one search box finds products, colours, tools, advice and news. Every page is readable by Google and AI search, the home page shows the company\u2019s awards, and visits are measured with Vercel and Google Analytics. A security review closed every table to the public except the forms.',
+        media: [],
       },
     ],
   }),
@@ -210,6 +218,8 @@ export const projects = [
       'Quotations, invoices & receipts',
       'Stock, suppliers & installation jobs',
       'Online shop connected to the POS (live)',
+      'Google Business listing',
+      'Search-ready pages & WhatsApp link previews',
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Tailwind CSS'],
     link: 'https://mssecuritysystemsltd.com',
@@ -261,7 +271,7 @@ export const projects = [
     sector: 'Events · Creative marketplace',
     featured: true,
     sort_order: 3,
-    summary: 'Website, creative marketplace and admin dashboard for an art exhibition, fashion runway and market in Kampala, 12–13 December 2026.',
+    summary: 'Website, creative marketplace and admin dashboard for an art exhibition, fashion runway and market in Kampala. The event moves to February 2027; the marketplace is open now.',
     problem:
       'Bling Fest brings small businesses, artists, portrait painters and designers together for one weekend. But a market day ends, and the customers leave with it. The organisers also needed a fair, organised way to take in and review hundreds of vendor applications.',
     solution:
@@ -276,7 +286,7 @@ export const projects = [
       'Security pass & report',
     ],
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'Cloudinary', 'Render'],
-    link: 'https://bling-fest.onrender.com',
+    link: 'https://blingfest.org',
     cover_url: '/projects/bling-fest/cover.jpg',
     sections: [
       {
@@ -329,6 +339,7 @@ export const projects = [
     disciplines: ['Website', 'Software'],
     deliverables: [
       'Online store',
+      'Catalogue of 230+ products',
       'Admin dashboard',
       'Orders, stock & supplier sourcing',
       'Delivery zones, vouchers & returns',
