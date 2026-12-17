@@ -54,7 +54,7 @@ export const projects = [
       'A Ugandan paint brand clients have known for about 30 years had a wide range of decorative, industrial, waterproofing and wood care products, but no single system tying its logo, packaging, catalogue and social media together, and no website it fully owns.',
     solution:
       'We designed packaging and product mockups across the range, produced the 2026 product catalogue, and run the social media with posters and short videos. We also built and launched a catalogue website the company fully owns, with colour systems, data sheets, quote requests and a staff dashboard, live at peacock.co.ug.',
-    disciplines: ['Packaging', 'Graphic design', 'Print & stationery', 'Social media', 'Video ads', 'Website'],
+    disciplines: ['Packaging', 'Graphic design', 'Print & stationery', 'Social media', 'Video ads', 'Website', 'Motion graphics'],
     deliverables: [
       'Packaging & labels',
       'Product mockups',
@@ -65,8 +65,7 @@ export const projects = [
       'Catalogue website with Paint Advisor',
       'Staff dashboard with roles & case tracking',
       'Colour visualiser & site search',
-      'Search-ready pages & analytics',
-    ],
+      'Search-ready pages & analytics', 'Motion logo & ads', 'Website launch posters', 'Branded gift bags'],
     stack: ['Illustrator', 'Photoshop', 'React', 'Supabase', 'Vercel'],
     cover_url: '/projects/peacock-paints/cover-product-range.jpg',
     sections: [
@@ -137,6 +136,26 @@ export const projects = [
         body: 'Since going live we kept building. A staff dashboard where every team member has their own login and role: quote requests, enquiries and feedback are assigned, forwarded to a colleague and logged, with CSV export on every tab and alerts when a request waits too long. Visitors can upload a photo of their room and try Peacock colours on it in the colour visualiser, and one search box finds products, colours, tools, advice and news. Every page is readable by Google and AI search, the home page shows the company\u2019s awards, and visits are measured with Vercel and Google Analytics. A security review closed every table to the public except the forms.',
         media: [],
       },
+      {
+        title: 'Motion logo & video ads',
+        body: 'The Peacock mark drawn on in motion, with its own sound, to open and close every video. A colour fan-deck ad built from the colour systems, and a presenter video with our sales team that shows customers how to reach the paint estimator: search Google, open peacock.co.ug, search for the estimator and enter the wall size.',
+        media: [
+          '/projects/peacock-paints/motion-logo.mp4#t=4.3',
+          '/projects/peacock-paints/motion-ad.mp4#t=12.6',
+          '/projects/peacock-paints/paint-estimator-video.mp4#t=18.8',
+        ],
+      },
+      {
+        title: 'Launch posters & gift bags',
+        body: 'Posters announcing the new website and what visitors can do on it, and branded gift bags for clients and partners, one with a QR code that opens the site.',
+        media: [
+          '/projects/peacock-paints/website-poster-1.jpg',
+          '/projects/peacock-paints/website-poster-2.jpg',
+          '/projects/peacock-paints/gift-bag-epoxy.jpg',
+          '/projects/peacock-paints/gift-bag-teal.jpg',
+          '/projects/peacock-paints/gift-bag-paint.jpg',
+        ],
+      },
     ],
   }),
   p({
@@ -152,7 +171,7 @@ export const projects = [
       'A crew doing epoxy floors, polishing, stamping and waterproofing across Uganda had no brand, no website and no way to show finished work, so new jobs came only by word of mouth.',
     solution:
       'We built the brand from nothing: logo, colour palette and mood board, then video ads cut from real site footage and concretefinisherug.com, which presents six floor systems, real projects and a quote form built around site visits. A Google Business listing, search optimisation and a YouTube channel are rolling out next.',
-    disciplines: ['Strategy', 'Brand identity', 'Print & stationery', 'Merchandise', 'Video ads', 'Website', 'Digital marketing'],
+    disciplines: ['Strategy', 'Brand identity', 'Print & stationery', 'Merchandise', 'Video ads', 'Website', 'Digital marketing', 'Motion graphics'],
     deliverables: ['Logo', 'Brand colours', 'Mood board', 'Business cards', 'Merchandise', 'Video ads', 'Website', 'Quote request form', 'Google Business listing', 'SEO'],
     stack: ['React'],
     link: 'https://concretefinisherug.com',
@@ -193,6 +212,14 @@ export const projects = [
           '/projects/concrete-finisher-ug/website-quote-form.jpg',
         ],
       },
+      {
+        title: 'Motion logo & services ad',
+        body: 'The CF badge built up stroke by stroke with a trowel sound, then a services ad: epoxy floors, polishing and finishing, from a bare slab to a finished floor, closing on the phone number and email.',
+        media: [
+          '/projects/concrete-finisher-ug/motion-logo.mp4#t=4.3',
+          '/projects/concrete-finisher-ug/motion-ad.mp4#t=10.4',
+        ],
+      },
     ],
   }),
   p({
@@ -209,7 +236,7 @@ export const projects = [
       'A shop selling CCTV, metal detectors, walkie-talkies, access control, smart locks and parking systems, and installing them, was tracking sales, stock, quotations and customer balances on paper, with no way for customers to browse or order online.',
     solution:
       'We designed the logo and rolled it out across flyers, stationery and merchandise. Then we built a point-of-sale system the staff use every day: sales and receipts, quotations, invoices, customer balances, stock and suppliers, installation jobs and online orders, working offline when the internet drops. A public website reads the same catalogue, so prices and stock stay in one place.',
-    disciplines: ['Brand identity', 'Print & stationery', 'Merchandise', 'Software', 'Website'],
+    disciplines: ['Brand identity', 'Print & stationery', 'Merchandise', 'Software', 'Website', 'Motion graphics'],
     deliverables: [
       'Logo & identity',
       'Flyers & price list',
@@ -281,6 +308,14 @@ export const projects = [
           '/projects/ms-home-security/website-checkout.jpg',
         ],
       },
+      {
+        title: 'Motion logo & ad',
+        body: 'The house-and-camera logo drawn on in motion, and an ad styled like a CCTV feed: live camera frames, scanning lines and the shop’s products, ending at TEC Plaza.',
+        media: [
+          '/projects/ms-home-security/motion-logo.mp4#t=4.3',
+          '/projects/ms-home-security/motion-ad.mp4#t=11.4',
+        ],
+      },
     ],
   }),
 
@@ -298,7 +333,7 @@ export const projects = [
       'Bling Fest brings small businesses, artists, portrait painters and designers together for one weekend. But a market day ends, and the customers leave with it. The organisers also needed a fair, organised way to take in and review hundreds of vendor applications.',
     solution:
       'We built a bold event site with a live countdown, three stages (art exhibition, fashion runway and creative market) and a vendor sign-up form. Every approved vendor gets their own storefront in the marketplace with a direct WhatsApp button, so they keep selling long after the fest. Behind it, an admin dashboard lets the team review applications, add private notes, approve or reject, and switch storefronts live or featured. Built to our security standard: secure sign-in, roles, rate limits, photo checks and an audit log.',
-    disciplines: ['Website', 'Software', 'Graphic design'],
+    disciplines: ['Website', 'Software', 'Graphic design', 'Motion graphics'],
     deliverables: [
       'Event website & countdown',
       'Vendor applications with photos',
@@ -341,6 +376,14 @@ export const projects = [
           '/projects/bling-fest/admin-applications.jpg',
           '/projects/bling-fest/admin-application.jpg',
           '/projects/bling-fest/admin-vendors.jpg',
+        ],
+      },
+      {
+        title: 'Motion logo & event ad',
+        body: 'A motion logo for the fest and an event ad for 6–7 February 2027: the dates, the stalls and the art, cut to the beat for TikTok and WhatsApp status.',
+        media: [
+          '/projects/bling-fest/motion-logo.mp4#t=3.3',
+          '/projects/bling-fest/event-ad-feb-2027.mp4#t=10.4',
         ],
       },
     ],
@@ -415,8 +458,8 @@ export const projects = [
       'A foundation that has cared for orphaned and vulnerable children in Kiboga since 2016 depended on personal networks to raise support. It had no recognisable identity and no place where donors anywhere in the world could learn about the children and give.',
     solution:
       'We designed the logo: a globe held in two hands, with a heart and the children at its centre, and the line "Changing lives, restoring hope, building futures". Then we built and launched the website: the story, five programmes (sponsorship and education, nutrition, health, women empowerment and capacity building), and three ways to give: a donation, sponsoring a child for $38 a month, or a dairy cow for $800.',
-    disciplines: ['Brand identity', 'Website'],
-    deliverables: ['Logo & identity', 'Website (live)', 'Donations, once or monthly', 'Child sponsorship', 'Dairy herd appeal'],
+    disciplines: ['Brand identity', 'Website', 'Graphic design'],
+    deliverables: ['Logo & identity', 'Website (live)', 'Donations, once or monthly', 'Child sponsorship', 'Dairy herd appeal', 'Legacy Christian School admissions poster'],
     link: 'https://thelegacyofloveglobalfoundation.org',
     cover_url: '/projects/legacy-of-love/cover.jpg',
     sections: [
@@ -439,6 +482,13 @@ export const projects = [
         title: 'Sponsor a child & the dairy appeal',
         body: 'Two focused journeys. Sponsorship in three steps: choose, give monthly, hear how they are doing. And a dairy herd appeal with a live tracker: $800 buys a cow that feeds the children every day, 20 cows to fund.',
         media: ['/projects/legacy-of-love/website-sponsor.jpg', '/projects/legacy-of-love/website-dairy-appeal.jpg'],
+      },
+      {
+        title: 'Legacy Christian School',
+        body: 'The foundation is opening a school in Lwamata, Kiboga. Its admissions poster carries the foundation’s identity: the emblem, teal and magenta, and the children it serves.',
+        media: [
+          '/projects/legacy-of-love/school-admissions-poster.jpg',
+        ],
       },
     ],
   }),
@@ -511,13 +561,85 @@ export const projects = [
     ],
   }),
   p({
+    slug: 'novaworks-motion',
+    name: 'Nova Works motion',
+    client: 'Nova Works',
+    category: 'venture',
+    status: 'live',
+    sector: 'Motion & video',
+    sort_order: 7,
+    summary: 'The studio\u2019s own motion: a logo sting with a sound logo, brand and service ads, and a thank-you film for our 2026 clients.',
+    problem: 'A studio that sells motion has to show it first, in its own colours, on the phone screens where clients scroll.',
+    solution: 'Vertical ads made from code, frame by frame, with original music: the sticks of the N rise into the Nova Works logo, the services ad walks through every division, "Need it? Sorted." answers what businesses ask for, and the year-end film thanks every client by name with the work we did for them.',
+    disciplines: ['Motion graphics', 'Video ads', 'Sound'],
+    deliverables: ['Logo sting & sound logo', 'Brand ad', 'Services ad', '"Need it? Sorted." ad', 'Search & analytics ad', '2026 thank-you film'],
+    cover_url: '/projects/novaworks/cover.jpg',
+    sections: [
+      {
+        title: 'Logo sting',
+        body: 'The N’s sticks rise one by one, then NOVA WORKS settles under them with its own sound. It opens and closes every Nova Works video.',
+        media: [
+          '/projects/novaworks/logo-sting.mp4#t=4.7',
+        ],
+      },
+      {
+        title: 'Ads',
+        body: 'The brand ad, timed to the founder’s own voice; the services ad across web, brand, motion and growth; and "Need it? Sorted.", a pendulum of what businesses need, answered one by one.',
+        media: [
+          '/projects/novaworks/brand-ad.mp4#t=15.6',
+          '/projects/novaworks/services-ad.mp4#t=12.4',
+          '/projects/novaworks/sorted-ad.mp4#t=6.1',
+          '/projects/novaworks/search-ad.mp4#t=6.5',
+        ],
+      },
+      {
+        title: 'Thank you, 2026',
+        body: 'A year-end film for the clients who trusted us: each brand on a turning wheel of its own screens, with what we built for it.',
+        media: [
+          '/projects/novaworks/thank-you-2026.mp4#t=12.2',
+        ],
+      },
+    ],
+  }),
+  p({
+    slug: 'amaal-charity',
+    name: 'Amaal Charity',
+    client: 'Amaal Charity',
+    status: 'in-progress',
+    sector: 'Non-profit',
+    sort_order: 8,
+    summary: 'An animated badge and photo template so every video and post from a charity\u2019s feeding programme carries its name.',
+    problem: 'A charity sharing hot-meal drives on social media had photos and videos that travelled without its name on them.',
+    solution: 'We animated its logo into a circle badge (the hand catches the figures, then the name lands) that sits on every video, and made a photo template with an orange gradient for posts like Hot Meals for All. A website is next.',
+    disciplines: ['Motion graphics', 'Social media'],
+    deliverables: ['Animated logo badge', 'Video branding', 'Photo post template', 'Website (next)'],
+    cover_url: '/projects/amaal-charity/post-hot-meals.jpg',
+    sections: [
+      {
+        title: 'Animated badge',
+        body: 'The badge flips in, the hand catches the figures and the name lands, then it rests in the corner of every video.',
+        media: [
+          '/projects/amaal-charity/badge.jpg',
+          '/projects/amaal-charity/badge-on-video.mp4#t=12.6',
+        ],
+      },
+      {
+        title: 'Photo posts',
+        body: 'One template for every post: the photo, an orange gradient and the badge.',
+        media: [
+          '/projects/amaal-charity/post-hot-meals.jpg',
+        ],
+      },
+    ],
+  }),
+  p({
     slug: 'posters-flyers',
     name: 'Posters & flyers',
     client: 'Various clients',
     status: 'live',
     sector: 'Print & social',
     sort_order: 6,
-    summary: 'Event posters, product flyers and price lists for a hotel, a shop and a manufacturer.',
+    summary: 'Event posters, product flyers and price lists for a hotel, a bakery, a shop and a manufacturer.',
     problem:
       'A flyer has a second or two to stop someone scrolling or walking past. It has to say what, where, when and how much, and still look like the brand.',
     solution:
@@ -545,6 +667,13 @@ export const projects = [
         title: 'The Plug: we are open',
         body: 'The launch poster for The Plug at Pioneer Mall.',
         media: ['/projects/posters-flyers/the-plug-we-are-open.jpg'],
+      },
+      {
+        title: 'Eat the Cake Ug',
+        body: 'A loud, crowded cake flyer rebuilt to breathe: one hero cake, one headline, the occasions in a single card and the order numbers where a thumb finds them.',
+        media: [
+          '/projects/posters-flyers/eat-the-cake-flyer.jpg',
+        ],
       },
     ],
   }),
@@ -740,15 +869,28 @@ export const projects = [
       'Player availability, suspensions & prices',
       'UPL news section',
       'Private leagues, head-to-head & cups',
-      'AFCON 2027 edition (next)',
-    ],
+      'AFCON 2027 edition (next)', 'Broadcast graphics package'],
     stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Expo', 'Render'],
+    cover_url: '/projects/upl-fantasy/cover.jpg',
     link: 'https://upl-fantasy.onrender.com',
     sections: [
       {
         title: 'Where it stands (December 2026)',
         body: 'Live as a beta, starting from Gameweek 13. All 18 clubs with their real squads, the season\u2019s results and fixtures, and match sheets loaded as games are played. Players carry availability, automatic suspensions, season stats and starting prices set from their form. A news section brings in stories from upl.co.ug and fufa.co.ug with credit to the source. Behind it, a Data Ops app lets match analysts log live events, verify each other\u2019s work and publish the points. An independent project, not affiliated with the Uganda Premier League or FUFA.',
         media: [],
+      },
+      {
+        title: 'Broadcast & social graphics',
+        body: 'A graphics package that runs inside the app and on match streams: a motion logo, branded loading screens, a live score bug with a goal alert, matchday and starting XI cards, full-time results, player of the match, transition stings, and a transparent overlay page that streaming software (OBS or vMix) loads as a browser source for lower thirds: goals, substitutions, cards and VAR. Shown here with sample clubs and players.',
+        media: [
+          '/projects/upl-fantasy/motion-logo.mp4#t=2.5',
+          '/projects/upl-fantasy/scorebug-goal-alert.mp4#t=4.8',
+          '/projects/upl-fantasy/matchday-lineup-results.mp4#t=10.1',
+          '/projects/upl-fantasy/broadcast-overlay.mp4#t=23.1',
+          '/projects/upl-fantasy/player-of-the-match.mp4#t=5.1',
+          '/projects/upl-fantasy/loading-graphics.mp4#t=11.2',
+          '/projects/upl-fantasy/sting.mp4#t=2.1',
+        ],
       },
     ],
   }),
