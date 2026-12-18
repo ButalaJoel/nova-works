@@ -147,7 +147,7 @@ export const projects = [
       },
       {
         title: 'Launch posters & gift bags',
-        body: 'Posters announcing the new website and what visitors can do on it, and branded gift bags for clients and partners, one with a QR code that opens the site.',
+        body: 'Posters announcing the new website and what visitors can do on it, and branded gift bags for clients and partners. The epoxy bag follows the floor-coating tin label and carries a QR code to the industrial coatings page; it prints on A4 sheets (front, back and two side gussets).',
         media: [
           '/projects/peacock-paints/website-poster-1.jpg',
           '/projects/peacock-paints/website-poster-2.jpg',
