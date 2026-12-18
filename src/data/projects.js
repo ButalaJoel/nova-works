@@ -639,7 +639,7 @@ export const projects = [
     status: 'live',
     sector: 'Print & social',
     sort_order: 6,
-    summary: 'Event posters, product flyers and price lists for a hotel, a bakery, a shop and a manufacturer.',
+    summary: 'Event posters, flyers, price lists and print stationery for a hotel, a bakery, a mining fleet, a shop and a manufacturer.',
     problem:
       'A flyer has a second or two to stop someone scrolling or walking past. It has to say what, where, when and how much, and still look like the brand.',
     solution:
@@ -673,6 +673,13 @@ export const projects = [
         body: 'A loud, crowded cake flyer rebuilt to breathe: one hero cake, one headline, the occasions in a single card and the order numbers where a thumb finds them.',
         media: [
           '/projects/posters-flyers/eat-the-cake-flyer.jpg',
+        ],
+      },
+      {
+        title: 'Mu-Bia Mining service card',
+        body: 'An A6 vehicle service card for a mining company\u2019s fleet: card number, service and next-service mileage, and a checklist from engine oil to grease, rebuilt from a phone photo into a sharp print file.',
+        media: [
+          '/projects/posters-flyers/mubia-service-card.jpg',
         ],
       },
     ],
